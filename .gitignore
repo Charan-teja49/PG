@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-ssr/
+.env*
+!.env.example
+scripts/.env*
+.DS_Store
+*.log
+.vscode/*
+!.vscode/tasks.json
+.idea/
+.figma/
+.claude/
+.cache/
+*.tsbuildinfo
+supabase/.temp/

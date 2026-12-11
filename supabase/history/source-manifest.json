@@ -1,0 +1,77 @@
+{
+  "source_commit": "879fd3a1db0590065bf935fc8acf08766bf4df17",
+  "files": [
+    {
+      "file": "0001_init.sql",
+      "sha256": "3720293be6e5041c5d90611084957b33862c85a3bfa291051529dca10cb3b274"
+    },
+    {
+      "file": "0002_seed_buildings.sql",
+      "sha256": "34c11851afc7cda3e8eb6721ab8a3f198c8bcd2102034eff87cd0d184045dc38"
+    },
+    {
+      "file": "0003_rls.sql",
+      "sha256": "9750bb4f29760b4a617a825c4bcede04e6d7967da57904e7b477fc7c006684c6"
+    },
+    {
+      "file": "0004_test_data.sql",
+      "sha256": "34c11851afc7cda3e8eb6721ab8a3f198c8bcd2102034eff87cd0d184045dc38"
+    },
+    {
+      "file": "0005_visitor_log.sql",
+      "sha256": "ba858580b40cd6cf3260aa9f27121d3abab6c21430ca2ae1d196814825eeff44"
+    },
+    {
+      "file": "0006_student_extras.sql",
+      "sha256": "fac0a2fb7abb7501d5b2aa871ff7cc0fb04c35b8556a1233281610c50b767e42"
+    },
+    {
+      "file": "0007_storage_policies.sql",
+      "sha256": "9c0ccb9e03e3ab890a70011e9f9f92c576afec48d8de8a962f478b795894dae8"
+    },
+    {
+      "file": "0008_visitor_requests.sql",
+      "sha256": "0808a2104defad383cb63981991d4fff59b43cd58cc225ef2c5885bc5836b308"
+    },
+    {
+      "file": "0009_intelligent_module_schema.sql",
+      "sha256": "876157eea2a741d036d63b1ed414a9afe8cf1bd78e4e55df468da59d5cb8dcfa"
+    },
+    {
+      "file": "0010_pg_config.sql",
+      "sha256": "e3e13f8ce0e6902ec3c31cd20853730a2a0827127477de7cfded1290fb7fe633"
+    },
+    {
+      "file": "0011_authorization_hardening.sql",
+      "sha256": "dba9c73cdc2e9df40c6f6b6876345743b2366798f5d6fc9514fef643362804a3"
+    },
+    {
+      "file": "0012_primary_owner.sql",
+      "sha256": "1fa683abce8cd94c40542b900f8dac40610b5289eb88de43f0e41633469efc10"
+    },
+    {
+      "file": "20261201110353_owner_profile_grants.sql",
+      "sha256": "f826600320f208938ebd8a42bcb800f0505f218bc603090dc76e23ccda19aba3"
+    },
+    {
+      "file": "20261201110518_building_permissions.sql",
+      "sha256": "b25c8a46358d2296fc3f2503adfc0eab94500fd1ad3ce2739e8215f0684a2f4b"
+    },
+    {
+      "file": "20261201110524_private_documents.sql",
+      "sha256": "892352afbaba4d98e9e6bfe9f8a9cedbd53ce146c46e2c2923fbc1a938c5025a"
+    },
+    {
+      "file": "20261201110529_transactions.sql",
+      "sha256": "0747a58bce4ee1216f84bdbd66f4ecb69c60cdb3dd2ebfb8be8a8b27470f4f21"
+    },
+    {
+      "file": "20261201112553_verified_recovery.sql",
+      "sha256": "5888259d534ec5c3dd5db2d907918c3b64d83dfd402f1f159257e04742455ad5"
+    },
+    {
+      "file": "20261201155437_admission_and_receipts.sql",
+      "sha256": "9f64a7daaa44563a36a5e4a7c78c9e0e0fff91a267a0c738d09c689cdb6b2499"
+    }
+  ]
+}

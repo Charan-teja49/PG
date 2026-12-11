@@ -1,0 +1,136 @@
+{
+  "checked_at": "2026-12-11T17:57:57.012Z",
+  "test": "Vite development module loading with isolated fresh cache",
+  "all_http_200": true,
+  "smart_allocation_loaded_at_startup": true,
+  "authenticated_browser_tested": false,
+  "requests": [
+    {
+      "url": "/src/app/pages/admin/IntelligentPGModule.tsx",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/@react-refresh",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/@vite/client",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/@fs/workspace/scratch/bd255440cb6e/pg-smart-dev-cache-S6s6mS/deps/react_jsx-dev-runtime.js?v=30533b61",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/@fs/workspace/scratch/bd255440cb6e/pg-smart-dev-cache-S6s6mS/deps/react.js?v=30533b61",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/@fs/workspace/scratch/bd255440cb6e/pg-smart-dev-cache-S6s6mS/deps/sonner.js?v=75ee13a3",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/@fs/workspace/scratch/bd255440cb6e/pg-smart-dev-cache-S6s6mS/deps/lucide-react.js?v=8ea4e073",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/lib/BuildingContext.tsx",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/data/students.ts",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/data/beds.ts",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/data/intelligentModule.ts",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/lib/supabase.ts",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/@fs/workspace/scratch/bd255440cb6e/pg-recovered/pg_website-application--main/node_modules/.pnpm/vite@6.4.6_@types+node@20.19.40_jiti@2.7.0_lightningcss@1.30.1/node_modules/vite/dist/client/env.mjs",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/@fs/workspace/scratch/bd255440cb6e/pg-smart-dev-cache-S6s6mS/deps/chunk-KPEDPSPC.js?v=3f4526d1",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/@fs/workspace/scratch/bd255440cb6e/pg-smart-dev-cache-S6s6mS/deps/chunk-G3PMV62Z.js?v=3f4526d1",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/data/intelligence/scoring.ts",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/@fs/workspace/scratch/bd255440cb6e/pg-smart-dev-cache-S6s6mS/deps/@supabase_supabase-js.js?v=627254e8",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/@fs/workspace/scratch/bd255440cb6e/pg-smart-dev-cache-S6s6mS/deps/chunk-YRQ6SUXN.js?v=3f4526d1",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/data/intelligence/roomHealth.ts",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/data/intelligence/compatibility.ts",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/data/intelligence/capacity.ts",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/data/intelligence/explainability.ts",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/routes.tsx",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/src/app/components/SmartAllocationErrorBoundary.tsx",
+      "status": 200,
+      "content_type": "text/javascript"
+    },
+    {
+      "url": "/admin/smart-allocation",
+      "status": 200,
+      "content_type": "text/html"
+    }
+  ],
+  "checked_requests": 25,
+  "javascript_module_responses": 24
+}

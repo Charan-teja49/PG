@@ -1,0 +1,22 @@
+[
+  {
+    "function": "provision-admin",
+    "unauthenticated_empty_post_status": 401,
+    "rejected": true
+  },
+  {
+    "function": "provision-student",
+    "unauthenticated_empty_post_status": 401,
+    "rejected": true
+  },
+  {
+    "function": "reset-admin-password",
+    "unauthenticated_empty_post_status": 401,
+    "rejected": true
+  },
+  {
+    "function": "resident-document",
+    "unauthenticated_empty_post_status": 401,
+    "rejected": true
+  }
+]

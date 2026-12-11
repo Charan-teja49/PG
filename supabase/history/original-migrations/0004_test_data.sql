@@ -1,0 +1,1 @@
+-- Reserved historical version. Disposable demo data lives in supabase/demo/.

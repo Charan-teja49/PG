@@ -1,0 +1,53 @@
+[
+  {
+    "route": "/rest/v1/pg_config",
+    "status": 401
+  },
+  {
+    "route": "/rest/v1/public_building_prices",
+    "status": 200,
+    "rows": 0
+  },
+  {
+    "route": "/rest/v1/public_room_availability",
+    "status": 200,
+    "rows": 0
+  },
+  {
+    "function": "provision-admin",
+    "anonymous_get_status": 405,
+    "interpretation": "Method rejection only; POST authentication rejection is recorded separately."
+  },
+  {
+    "function": "provision-student",
+    "anonymous_get_status": 405,
+    "interpretation": "Method rejection only; POST authentication rejection is recorded separately."
+  },
+  {
+    "function": "reset-admin-password",
+    "anonymous_get_status": 405,
+    "interpretation": "Method rejection only; POST authentication rejection is recorded separately."
+  },
+  {
+    "function": "resident-document",
+    "anonymous_get_status": 405,
+    "interpretation": "Method rejection only; POST authentication rejection is recorded separately."
+  },
+  {
+    "function": "recover-access",
+    "anonymous_get_status": 405,
+    "interpretation": "Method rejection only; POST authentication rejection is recorded separately."
+  },
+  {
+    "function": "resident-document",
+    "preflight_status": 200,
+    "allow_origin": "*",
+    "allow_headers": "authorization, apikey, content-type, x-client-info"
+  },
+  {
+    "function": "recover-access",
+    "preflight_status": 200,
+    "allow_origin": "*",
+    "allow_headers": "authorization, apikey, content-type, x-client-info"
+  }
+]

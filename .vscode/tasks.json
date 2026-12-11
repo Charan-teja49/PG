@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PG Updated: Start",
+      "type": "shell",
+      "command": "corepack",
+      "args": ["pnpm", "dev", "--host", "127.0.0.1", "--open"],
+      "windows": {
+        "command": "${workspaceFolder}\\START-UPDATED-PG.cmd",
+        "args": []
+      },
+      "options": {"cwd": "${workspaceFolder}"},
+      "presentation": {"reveal": "always", "panel": "dedicated"},
+      "problemMatcher": []
+    }
+  ]
+}

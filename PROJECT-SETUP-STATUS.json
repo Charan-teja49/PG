@@ -1,0 +1,65 @@
+{
+  "project_name": "PG Updated",
+  "folder_name": "PG_Updated_New",
+  "package_name": "pg-hostel-management-updated",
+  "protected_old_supabase_project_ref": "egedgyagfqdamzconjek",
+  "new_supabase_project_ref": "komfsxinvkavtnutvbqd",
+  "organization_candidate_id": "cpnovpepmqwpkgksnqoi",
+  "organization_candidate_name": "Charan-teja49's Org",
+  "organization_confirmed": true,
+  "creation_status": "owner_configured_remaining_setup_pending",
+  "development_port": 5174,
+  "preview_port": 4174,
+  "source_commit": "879fd3a1db0590065bf935fc8acf08766bf4df17",
+  "earlier_frontend_repairs_restored": true,
+  "new_backend_configured": true,
+  "new_supabase_project_name": "PG Updated",
+  "new_supabase_region": "ap-south-1",
+  "supabase_project_url": "https://komfsxinvkavtnutvbqd.supabase.co",
+  "public_key_configured": true,
+  "schema_migration_version": "20261210181256",
+  "schema_migration_name": "pg_updated_baseline",
+  "old_customer_data_copied": false,
+  "schema_migrations": [
+    {
+      "version": "20261210181256",
+      "name": "pg_updated_baseline"
+    },
+    {
+      "version": "20261210181647",
+      "name": "harden_internal_functions"
+    }
+  ],
+  "edge_functions": [
+    "provision-admin",
+    "provision-student",
+    "reset-admin-password",
+    "resident-document",
+    "recover-access"
+  ],
+  "owner_account_created": true,
+  "property_catalogue_created": false,
+  "frontend_deployed": false,
+  "old_project_modified": false,
+  "hosted_auth_signup_disabled": false,
+  "owner_database_linkage_verified": true,
+  "owner_email_confirmed": true,
+  "owner_verification_date": "2026-12-11",
+  "owner_count": 1,
+  "authenticated_frontend_login_tested": false,
+  "smart_allocation_load_repair": {
+    "date": "2026-12-11",
+    "route_import": "static",
+    "route_error_boundary": true,
+    "cache_refresh_launcher": true,
+    "typecheck_passed": true,
+    "production_build_passed": true,
+    "development_module_graph_http_checks_passed": true,
+    "router_error_fixture_passed": true,
+    "windows_failure_reproduced": false,
+    "authenticated_browser_workflow_tested": false
+  },
+  "repository_url": "https://github.com/Charan-teja49/PG",
+  "repository_branch": "main",
+  "repository_excludes_environment_files": true
+}

@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-11T17:59:04.992Z",
+  "test": "React Router server-rendered error-state fixture",
+  "fallback_renders": true,
+  "admin_shell_preserved": true,
+  "dashboard_available": true,
+  "error_details_not_rendered": true,
+  "browser_clicks_tested": false
+}
